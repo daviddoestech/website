@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>David Does Tech</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:Inter,sans-serif;
+  background:#0b0d12;
+  color:white;
+  overflow-x:hidden;
+}
+
+/* background glow */
+.bg{
+  position:fixed;
+  width:600px;
+  height:600px;
+  background:radial-gradient(circle,rgba(96,165,250,0.14),transparent 70%);
+  top:-250px;
+  left:-200px;
+  animation:float 12s infinite ease-in-out;
+  z-index:-1;
+}
+
+.bg2{
+  position:fixed;
+  width:500px;
+  height:500px;
+  background:radial-gradient(circle,rgba(167,139,250,0.12),transparent 70%);
+  bottom:-250px;
+  right:-200px;
+  animation:float 16s infinite ease-in-out;
+  z-index:-1;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(25px)}
+}
+
+.container{
+  max-width:1000px;
+  margin:auto;
+  padding:50px 20px;
+}
+
+/* header */
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:45px;
+}
+
+.logo{
+  font-weight:900;
+  letter-spacing:2px;
+}
+
+nav a{
+  color:#aaa;
+  margin-left:16px;
+  text-decoration:none;
+  font-size:13px;
+}
+nav a:hover{color:white}
+
+/* hero */
+.hero{
+  margin-bottom:50px;
+}
+
+.hero h1{
+  font-size:54px;
+  margin:0;
+}
+
+.hero p{
+  color:#aaa;
+  margin-top:10px;
+  font-size:15px;
+  max-width:650px;
+}
+
+/* sections */
+.section{
+  margin-top:45px;
+}
+
+h2{
+  font-size:14px;
+  letter-spacing:2px;
+  color:#888;
+  margin-bottom:12px;
+}
+
+/* cards */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:14px;
+}
+
+.card{
+  background:#121826;
+  border:1px solid #1f2937;
+  padding:18px;
+  border-radius:12px;
+  transition:0.25s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  border-color:#3b82f6;
+}
+
+/* badge */
+.badge{
+  display:inline-block;
+  font-size:11px;
+  padding:3px 8px;
+  background:#1f2937;
+  border-radius:6px;
+  color:#aaa;
+  margin-bottom:8px;
+}
+
+/* twitch dot */
+.live{
+  font-size:12px;
+  color:#aaa;
+}
+
+.dot{
+  display:inline-block;
+  width:8px;
+  height:8px;
+  background:#ef4444;
+  border-radius:50%;
+  margin-right:6px;
+  animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+  0%{opacity:1}
+  50%{opacity:0.3}
+  100%{opacity:1}
+}
+
+/* buttons */
+.btn{
+  display:inline-block;
+  margin-top:10px;
+  padding:8px 12px;
+  border-radius:8px;
+  background:#1f2937;
+  color:white;
+  text-decoration:none;
+  font-size:13px;
+  transition:0.2s;
+}
+
+.btn:hover{
+  background:#3b82f6;
+}
+
+footer{
+  text-align:center;
+  color:#555;
+  font-size:12px;
+  margin-top:60px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+<div class="bg2"></div>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">DAVID DOES TECH</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#setup">Setup</a>
+      <a href="#work">Work</a>
+      <a href="#youtube">YouTube</a>
+      <a href="https://twitch.tv/david_does_tech" target="_blank">Twitch</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>Tech Creator. Gamer. Builder.</h1>
+    <p>
+      I make tech videos, play games like Geometry Dash & Minecraft, and constantly “fix” my PC until something changes.
+    </p>
+  </div>
+
+  <!-- ABOUT -->
+  <div class="section" id="about">
+    <h2>ABOUT</h2>
+    <div class="card">
+      Tech YouTuber focused on gaming, PC setups, software testing, and experimenting with systems and tools.
+    </div>
+  </div>
+
+  <!-- SETUP -->
+  <div class="section" id="setup">
+    <h2>SETUP</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <div class="badge">MAIN MONITOR</div>
+        FUEGO G24CF1K — 240Hz 24"
+      </div>
+
+      <div class="card">
+        <div class="badge">SECONDARY MONITOR</div>
+        Samsung SyncMaster B2230W — 60Hz WSXGA+
+      </div>
+
+      <div class="card">
+        <div class="badge">KEYBOARD</div>
+        Aula Retribution 2088Z Mechanical (Red Switches)
+      </div>
+
+      <div class="card">
+        <div class="badge">MOUSE</div>
+        JEDEL WD-139 Wireless (Charging Dock)
+      </div>
+
+      <div class="card">
+        <div class="badge">BACKUP MOUSE</div>
+        Baracuda Orca Mouse (from gaming set)
+      </div>
+
+      <div class="card">
+        <div class="badge">PC</div>
+        RTX 3050 6GB • Ryzen 5 5500 • 16GB DDR4 • 1TB NVMe
+      </div>
+
+    </div>
+  </div>
+
+  <!-- WORK -->
+  <div class="section" id="work">
+    <h2>NOW WORKING ON</h2>
+
+    <div class="grid">
+      <div class="card">Improving YouTube content quality</div>
+      <div class="card">Building tech projects & tools</div>
+      <div class="card">Learning backend development</div>
+    </div>
+  </div>
+
+  <!-- YOUTUBE -->
+  <div class="section" id="youtube">
+    <h2>YOUTUBE</h2>
+
+    <div class="card">
+      <div class="badge">CHANNEL</div>
+      <p>Videos about tech, gaming, PC builds, and experiments.</p>
+
+      <a class="btn" href="https://www.youtube.com/@david_does_tech" target="_blank">
+        Visit Channel
+      </a>
+    </div>
+  </div>
+
+  <!-- TWITCH -->
+  <div class="section">
+    <h2>TWITCH</h2>
+
+    <div class="card">
+      <div class="live">
+        <span class="dot"></span>
+        Sometimes live — gaming & tech streams
+      </div>
+      <br>
+      <a class="btn" href="https://twitch.tv/david_does_tech" target="_blank">
+        Open Twitch
+      </a>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="section" id="contact">
+    <h2>CONTACT</h2>
+    <div class="card">
+      Email: <b>daviddoestech@emailthing.xyz</b>
+    </div>
+  </div>
+
+  <footer>
+    © David Does Tech
+  </footer>
+
+</div>
+
+</body>
+</html>
